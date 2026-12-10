@@ -1,0 +1,14 @@
+
+{
+  "appId": "com.swipetosurvive.game",
+  "versionName": "1.0",
+  "versionCode": 1,
+  "minimumVersionCode": 1,
+  "forceUpdate": false,
+  "apkUrl": "",
+  "sha256": "",
+  "releaseNotes": [
+    "Initial Android release",
+    "Swipe To Survive is now available"
+  ]
+}
