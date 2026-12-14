@@ -5,8 +5,8 @@
   "versionCode": 2,
   "minimumVersionCode": 1,
   "forceUpdate": false,
-  "apkUrl": "",
-  "sha256": "",
+  "apkUrl": "https://github.com/shirsho-2003/Swipe-To-Survive/releases/download/v1.1/Swipe-To-Survive-v1.1.apk",
+  "sha256": "682388E82A0F993B56FE4296AF3D3DBC2E47F3B662B07B0A0605BD64DB082CAD",
   "releaseNotes": [
     "Initial Android release",
     "Swipe To Survive is now available"
